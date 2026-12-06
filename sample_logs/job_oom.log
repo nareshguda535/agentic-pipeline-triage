@@ -1,0 +1,6 @@
+2026-01-14 07:15:00 INFO  Pipeline 'clickstream_hourly' started (run_id=run-88455)
+2026-01-14 07:15:31 INFO  Joining events (2.1B rows) with dim_devices (48 rows) on device_key
+2026-01-14 07:19:44 WARN  Executor 7 lost: container killed by YARN for exceeding memory limits
+2026-01-14 07:21:02 ERROR java.lang.OutOfMemoryError: Java heap space in stage 14 (shuffle write 38.4 GB)
+2026-01-14 07:21:03 ERROR Spark job aborted: FetchFailedException — shuffle fetch failure after executor loss
+2026-01-14 07:21:04 INFO  Pipeline 'clickstream_hourly' FAILED; table gold.clickstream_hourly stale since 06:00

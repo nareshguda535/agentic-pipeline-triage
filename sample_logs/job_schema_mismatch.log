@@ -1,0 +1,7 @@
+2026-01-14 06:02:11 INFO  Pipeline 'sales_daily_load' started (run_id=run-88412)
+2026-01-14 06:02:14 INFO  Reading source table crm.orders from landing zone
+2026-01-14 06:03:47 INFO  Bronze write complete: 184,203 rows
+2026-01-14 06:04:02 ERROR Task 'silver_transform' failed
+org.apache.spark.sql.AnalysisException: cannot resolve 'discount_pct' given input columns: [order_id, customer_id, order_date, gross_amount, net_amount, region]
+2026-01-14 06:04:02 ERROR [DELTA_SCHEMA_MISMATCH] Column 'discount_pct' not found in target table silver.orders
+2026-01-14 06:04:03 INFO  Pipeline 'sales_daily_load' FAILED after 1m 52s; table silver.orders not updated
